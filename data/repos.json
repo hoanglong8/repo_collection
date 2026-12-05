@@ -2,7 +2,7 @@
   "source": "https://phandonggiang.com/kho-repo",
   "source_name": "Kho Repo – Phan Đông Giang",
   "crawled_at": "2026-11-30",
-  "total": 1069,
+  "total": 1079,
   "repos": [
     {
       "name": "codecrafters-io/build-your-own-x",
@@ -2993,6 +2993,17 @@
       "language": "Python",
       "topic": "genmedia",
       "preview": "https://opengraph.githubassets.com/1/RVC-Boss/GPT-SoVITS"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars_text": "65.0K",
+      "stars": 65024,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+      "origin": "TopRepo"
     },
     {
       "name": "upstash/context7",
@@ -9088,6 +9099,17 @@
       "preview": "https://opengraph.githubassets.com/1/apify/apify-mcp-server"
     },
     {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "stars_text": "16.5K",
+      "stars": 16491,
+      "language": "TypeScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/google-labs-code/stitch-skills",
+      "origin": "TopRepo"
+    },
+    {
       "name": "salomonelli/best-resume-ever",
       "url": "https://github.com/salomonelli/best-resume-ever",
       "description": ":necktie: :briefcase: Build fast :rocket: and easy multiple beautiful resumes and create your best CV ever! Made with Vue and LESS.",
@@ -10275,6 +10297,17 @@
       "preview": "https://opengraph.githubassets.com/1/cporter202/API-mega-list"
     },
     {
+      "name": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "stars_text": "8.2K",
+      "stars": 8223,
+      "language": "TypeScript",
+      "topic": "Bảo mật",
+      "preview": "https://opengraph.githubassets.com/1/qybaihe/bla",
+      "origin": "TopRepo"
+    },
+    {
       "name": "remotion-dev/skills",
       "url": "https://github.com/remotion-dev/skills",
       "description": "Agent Skills",
@@ -10283,6 +10316,17 @@
       "language": "TypeScript",
       "topic": "genvideo",
       "preview": "https://opengraph.githubassets.com/1/remotion-dev/skills"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars_text": "7.8K",
+      "stars": 7811,
+      "language": "Rust",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+      "origin": "TopRepo"
     },
     {
       "name": "Jakeschincariol/youtube-agent-skill",
@@ -10325,6 +10369,28 @@
       "preview": "https://opengraph.githubassets.com/1/Augani/openreel-video"
     },
     {
+      "name": "rasbt/reasoning-from-scratch",
+      "url": "https://github.com/rasbt/reasoning-from-scratch",
+      "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+      "stars_text": "6.2K",
+      "stars": 6189,
+      "language": "Jupyter Notebook",
+      "topic": "Học tập & Tài liệu",
+      "preview": "https://opengraph.githubassets.com/1/rasbt/reasoning-from-scratch",
+      "origin": "TopRepo"
+    },
+    {
+      "name": "dickwu/apple-design-skill",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "stars_text": "6.1K",
+      "stars": 6141,
+      "language": "JavaScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/dickwu/apple-design-skill",
+      "origin": "TopRepo"
+    },
+    {
       "name": "microsoft/skill-recorder",
       "url": "https://github.com/microsoft/skill-recorder",
       "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
@@ -10345,6 +10411,17 @@
       "preview": "https://opengraph.githubassets.com/1/RoutineMiku/apkstart"
     },
     {
+      "name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "stars_text": "5.2K",
+      "stars": 5220,
+      "language": "Rust",
+      "topic": "Ứng dụng & Tiện ích",
+      "preview": "https://opengraph.githubassets.com/1/dmtrKovalenko/fframes",
+      "origin": "TopRepo"
+    },
+    {
       "name": "zenstory-ai/drama-skills",
       "url": "https://github.com/zenstory-ai/drama-skills",
       "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
@@ -10355,6 +10432,17 @@
       "preview": "https://opengraph.githubassets.com/1/zenstory-ai/drama-skills"
     },
     {
+      "name": "SoMarkAI/OXR",
+      "url": "https://github.com/SoMarkAI/OXR",
+      "description": "An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.",
+      "stars_text": "4.4K",
+      "stars": 4429,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/SoMarkAI/OXR",
+      "origin": "TopRepo"
+    },
+    {
       "name": "cporter202/scraping-apis-for-devs",
       "url": "https://github.com/cporter202/scraping-apis-for-devs",
       "description": "This GitHub repo is a powerhouse collection of scraping APIs for developers that you can start using immediately to build everything from simple automations to full-scale applications.",
@@ -10363,6 +10451,17 @@
       "language": "JavaScript",
       "topic": "scrape",
       "preview": "https://opengraph.githubassets.com/1/cporter202/scraping-apis-for-devs"
+    },
+    {
+      "name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars_text": "4.0K",
+      "stars": 4007,
+      "language": "TypeScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/INK-Q/agy-fast",
+      "origin": "TopRepo"
     },
     {
       "name": "ericosiu/ai-marketing-skills",
@@ -10503,6 +10602,17 @@
       "language": "JavaScript",
       "topic": "skills",
       "preview": "https://opengraph.githubassets.com/1/Illyism/seo-skills"
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "stars_text": "1.7K",
+      "stars": 1745,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/microsoft/FreeHand",
+      "origin": "TopRepo"
     },
     {
       "name": "Tejashmakwana/motionmaxxing",
