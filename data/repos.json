@@ -2,7 +2,7 @@
   "source": "https://phandonggiang.com/kho-repo",
   "source_name": "Kho Repo – Phan Đông Giang",
   "crawled_at": "2026-12-05",
-  "total": 1122,
+  "total": 1132,
   "repos": [
     {
       "name": "codecrafters-io/build-your-own-x",
@@ -8439,6 +8439,17 @@
       "preview": "https://opengraph.githubassets.com/1/ag-ui-protocol/ag-ui"
     },
     {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars_text": "18.5K",
+      "stars": 18519,
+      "language": "Rust",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/wrong-nebula/sculta",
+      "origin": "TopRepo"
+    },
+    {
       "name": "getmaxun/maxun",
       "url": "https://github.com/getmaxun/maxun",
       "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
@@ -10320,6 +10331,17 @@
       "preview": "https://opengraph.githubassets.com/1/davisking/dlib"
     },
     {
+      "name": "genspark-ai/genoffice",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+      "stars_text": "14.5K",
+      "stars": 14466,
+      "language": "TypeScript",
+      "topic": "Ứng dụng & Tiện ích",
+      "preview": "https://opengraph.githubassets.com/1/genspark-ai/genoffice",
+      "origin": "TopRepo"
+    },
+    {
       "name": "BuilderIO/mitosis",
       "url": "https://github.com/BuilderIO/mitosis",
       "description": "Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more.",
@@ -10415,6 +10437,17 @@
       "preview": "https://opengraph.githubassets.com/1/rany2/edge-tts"
     },
     {
+      "name": "keephq/keep",
+      "url": "https://github.com/keephq/keep",
+      "description": "The open-source AIOps and alert management platform",
+      "stars_text": "12.6K",
+      "stars": 12605,
+      "language": "Python",
+      "topic": "Hạ tầng & Hệ thống",
+      "preview": "https://opengraph.githubassets.com/1/keephq/keep",
+      "origin": "TopRepo"
+    },
+    {
       "name": "vesoft-inc/nebula",
       "url": "https://github.com/vesoft-inc/nebula",
       "description": "  A distributed, fast open-source graph database featuring horizontal scalability and high availability",
@@ -10477,6 +10510,17 @@
       "preview": "https://opengraph.githubassets.com/1/cobusgreyling/loop-engineering"
     },
     {
+      "name": "elie222/rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "stars_text": "11.7K",
+      "stars": 11682,
+      "language": "TypeScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/elie222/rakazo",
+      "origin": "TopRepo"
+    },
+    {
       "name": "AgriciDaniel/claude-ads",
       "url": "https://github.com/AgriciDaniel/claude-ads",
       "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
@@ -10515,6 +10559,17 @@
       "language": "PHP",
       "topic": "biz",
       "preview": "https://opengraph.githubassets.com/1/invoiceninja/invoiceninja"
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "stars_text": "10.6K",
+      "stars": 10619,
+      "language": "Python",
+      "topic": "Ứng dụng & Tiện ích",
+      "preview": "https://opengraph.githubassets.com/1/ethanplusai/sellbird",
+      "origin": "TopRepo"
     },
     {
       "name": "kajisho5/ffmpeg-skill",
@@ -10648,6 +10703,17 @@
       "preview": "https://opengraph.githubassets.com/1/ONLYOFFICE/DocumentServer"
     },
     {
+      "name": "Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+      "stars_text": "7.1K",
+      "stars": 7053,
+      "language": "TypeScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/Marker-Inc-Korea/AutoRAG",
+      "origin": "TopRepo"
+    },
+    {
       "name": "vas3k/TaxHacker",
       "url": "https://github.com/vas3k/TaxHacker",
       "description": "Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories",
@@ -10676,6 +10742,17 @@
       "language": "Python",
       "topic": "genvideo",
       "preview": "https://opengraph.githubassets.com/1/modelscope/FunClip"
+    },
+    {
+      "name": "baserow/baserow",
+      "url": "https://github.com/baserow/baserow",
+      "description": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+      "stars_text": "6.5K",
+      "stars": 6545,
+      "language": "Python",
+      "topic": "API & Dữ liệu",
+      "preview": "https://opengraph.githubassets.com/1/baserow/baserow",
+      "origin": "TopRepo"
     },
     {
       "name": "browser-act/skills",
@@ -10769,6 +10846,28 @@
       "language": "Python",
       "topic": "genvideo",
       "preview": "https://opengraph.githubassets.com/1/zenstory-ai/drama-skills"
+    },
+    {
+      "name": "0xShug0/audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+      "stars_text": "4.7K",
+      "stars": 4740,
+      "language": "C++",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/0xShug0/audio.cpp",
+      "origin": "TopRepo"
+    },
+    {
+      "name": "usemoss/moss",
+      "url": "https://github.com/usemoss/moss",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "stars_text": "4.6K",
+      "stars": 4566,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/usemoss/moss",
+      "origin": "TopRepo"
     },
     {
       "name": "SoMarkAI/OXR",
@@ -10911,6 +11010,17 @@
       "language": "Khác",
       "topic": "skills",
       "preview": "https://opengraph.githubassets.com/1/google-gemini/demolab"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "stars_text": "2.4K",
+      "stars": 2437,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/future-agi/future-agi",
+      "origin": "TopRepo"
     },
     {
       "name": "wrong-nebula/forma",
