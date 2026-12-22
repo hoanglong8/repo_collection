@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Kho Repo GitHub</title>
-<meta name="description" content="Bộ sưu tập các repo GitHub hữu ích, tổng hợp từ Kho Repo của Phan Đông Giang, cập nhật tự động hàng tuần."/>
+<meta name="description" content="Bộ sưu tập các repo GitHub hữu ích, tổng hợp từ Kho Repo của Phan Đông Giang và Kho Repo của Tuấn IT (tuanitz.com/kho-repo), lọc theo chủ đề, danh mục, thẻ và ngôn ngữ."/>
 <style>
   :root{
     --bg:#f6f7f9; --card:#ffffff; --text:#1f2430; --muted:#5c6470;
@@ -18,7 +18,10 @@
   .intro{color:var(--muted);margin:0 0 4px;line-height:1.55}
   .meta{color:var(--muted);font-size:14px;margin:0}
   .controls{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px}
-  .controls input[type="search"]{flex:1 1 260px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:15px;background:#fff}
+  .controls input[type="search"],.controls input[list]{flex:1 1 260px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:15px;background:#fff}
+  .controls input[list]{flex:0 1 220px}
+  .tag.clickable{cursor:pointer;border:0;font:inherit}
+  .tag.clickable:hover{background:#e2e5ea;color:var(--accent)}
   .controls select{padding:10px;border:1px solid var(--border);border-radius:10px;font-size:15px;background:#fff}
   .count{color:var(--muted);font-size:14px;margin:6px 0 14px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
@@ -47,8 +50,11 @@
     <p class="intro">Bộ sưu tập các repo GitHub hữu ích cho học tập và làm việc, chọn lọc theo chủ đề, ngôn ngữ và mức độ phổ biến.</p>
     <p class="meta">Tổng số: <strong id="total">...</strong> repo · Cập nhật: <strong id="updated">...</strong></p>
     <div class="controls">
-      <input type="search" id="q" placeholder="Tìm theo tên repo hoặc mô tả..." aria-label="Tìm kiếm repo"/>
+      <input type="search" id="q" placeholder="Tìm theo tên repo, mô tả hoặc thẻ..." aria-label="Tìm kiếm repo"/>
       <select id="topic" aria-label="Lọc theo chủ đề"><option value="">Tất cả chủ đề</option></select>
+      <select id="category" aria-label="Lọc theo danh mục"><option value="">Tất cả danh mục</option></select>
+      <input list="taglist" id="tag" placeholder="Lọc theo thẻ (tag)..." aria-label="Lọc theo thẻ"/>
+      <datalist id="taglist"></datalist>
       <select id="lang" aria-label="Lọc theo ngôn ngữ"><option value="">Tất cả ngôn ngữ</option></select>
       <select id="sort" aria-label="Sắp xếp">
         <option value="stars-desc">Sao giảm dần</option>
@@ -65,7 +71,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>Dữ liệu tổng hợp từ <a href="https://phandonggiang.com/kho-repo" target="_blank" rel="noopener">Kho Repo của Phan Đông Giang (phandonggiang.com/kho-repo)</a>, cập nhật tự động hàng tuần. Mọi repo thuộc về các tác giả tương ứng trên GitHub.</p>
+    <p>Dữ liệu tổng hợp từ <a href="https://phandonggiang.com/kho-repo" target="_blank" rel="noopener">Kho Repo của Phan Đông Giang (phandonggiang.com/kho-repo)</a> và <a href="https://tuanitz.com/kho-repo" target="_blank" rel="noopener">Kho Repo của Tuấn IT (tuanitz.com/kho-repo)</a> (crawl ngày 21/12/2026), gồm mô tả tiếng Việt, danh mục và thẻ lọc. Mọi repo thuộc về các tác giả tương ứng trên GitHub.</p>
   </div>
 </footer>
 <script>
@@ -76,6 +82,8 @@
   var countEl = document.getElementById('count');
   var qEl = document.getElementById('q');
   var topicEl = document.getElementById('topic');
+  var categoryEl = document.getElementById('category');
+  var tagEl = document.getElementById('tag');
   var langEl = document.getElementById('lang');
   var sortEl = document.getElementById('sort');
 
@@ -91,11 +99,15 @@
   function render(){
     var q = qEl.value.trim().toLowerCase();
     var topic = topicEl.value;
+    var category = categoryEl.value;
+    var tag = tagEl.value.trim().toLowerCase();
     var lang = langEl.value;
     var list = all.filter(function(r){
       if (topic && r.topic !== topic) return false;
+      if (category && (r.categories || [r.category]).indexOf(category) === -1) return false;
+      if (tag && !(r.tags || []).some(function(t){ return t.toLowerCase().indexOf(tag) !== -1; })) return false;
       if (lang && r.language !== lang) return false;
-      if (q && (r.name + ' ' + r.description).toLowerCase().indexOf(q) === -1) return false;
+      if (q && (r.name + ' ' + r.description + ' ' + (r.description_vi || '') + ' ' + (r.tags || []).join(' ') + ' ' + (r.category || '')).toLowerCase().indexOf(q) === -1) return false;
       return true;
     });
     if (sortEl.value === 'stars-desc') list.sort(function(a,b){ return b.stars - a.stars; });
@@ -125,8 +137,21 @@
         s.className = t[1]; s.textContent = t[0];
         tags.appendChild(s);
       });
+      if (r.category && r.category !== r.topic) {
+        var cs = document.createElement('span');
+        cs.className = 'tag'; cs.textContent = r.category;
+        tags.appendChild(cs);
+      }
+      (r.tags || []).forEach(function(t){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tag clickable'; b.textContent = '#' + t;
+        b.title = 'Lọc theo thẻ ' + t;
+        b.addEventListener('click', function(){ tagEl.value = t; render(); window.scrollTo({top: 0, behavior: 'smooth'}); });
+        tags.appendChild(b);
+      });
       var p = document.createElement('p');
-      p.className = 'desc'; p.textContent = r.description;
+      p.className = 'desc'; p.textContent = r.description_vi || r.description;
       body.appendChild(h); body.appendChild(tags); body.appendChild(p);
       card.appendChild(img); card.appendChild(body);
       grid.appendChild(card);
@@ -139,20 +164,34 @@
       all = data.repos || [];
       document.getElementById('total').textContent = data.total;
       document.getElementById('updated').textContent = data.crawled_at;
-      var topics = [], langs = [], seenT = {}, seenL = {};
+      var topics = [], cats = [], langs = [], tagCount = {};
+      var seenT = {}, seenC = {}, seenL = {};
       all.forEach(function(r){
         if (!seenT[r.topic]) { seenT[r.topic] = 1; topics.push(r.topic); }
+        (r.categories || [r.category]).forEach(function(c){
+          if (c && !seenC[c]) { seenC[c] = 1; cats.push(c); }
+        });
         if (!seenL[r.language]) { seenL[r.language] = 1; langs.push(r.language); }
+        (r.tags || []).forEach(function(t){ tagCount[t] = (tagCount[t] || 0) + 1; });
       });
       fillSelect(topicEl, topics);
+      fillSelect(categoryEl, cats);
       fillSelect(langEl, langs);
+      var taglist = document.getElementById('taglist');
+      Object.keys(tagCount)
+        .sort(function(a,b){ return tagCount[b] - tagCount[a] || a.localeCompare(b, 'vi'); })
+        .forEach(function(t){
+          var o = document.createElement('option');
+          o.value = t; o.label = tagCount[t] + ' repo';
+          taglist.appendChild(o);
+        });
       render();
     })
     .catch(function(){
       countEl.textContent = 'Không tải được dữ liệu. Vui lòng thử lại sau.';
     });
 
-  [qEl, topicEl, langEl, sortEl].forEach(function(el){
+  [qEl, topicEl, categoryEl, tagEl, langEl, sortEl].forEach(function(el){
     el.addEventListener('input', render);
     el.addEventListener('change', render);
   });
