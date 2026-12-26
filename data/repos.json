@@ -2,7 +2,7 @@
   "source": "https://phandonggiang.com/kho-repo",
   "source_name": "Kho Repo – Phan Đông Giang + Kho Repo – Tuấn IT (tuanitz.com/kho-repo)",
   "crawled_at": "2026-12-21",
-  "total": 1256,
+  "total": 1266,
   "repos": [
     {
       "name": "codecrafters-io/build-your-own-x",
@@ -7869,6 +7869,27 @@
         "TensorFlow",
         "học deep learning",
         "TensorFlow tutorial"
+      ]
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars_text": "43.7K",
+      "stars": 43684,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+      "origin": "TopRepo",
+      "description_vi": "Agent giọng nói + màn hình mã nguồn mở cho macOS, thay thế OpenAI Skydive, chạy với mọi mô hình.",
+      "category": "agent",
+      "categories": [
+        "agent"
+      ],
+      "tags": [
+        "voice agent",
+        "computer use",
+        "screen agent"
       ]
     },
     {
@@ -19521,6 +19542,27 @@
       ]
     },
     {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars_text": "14.5K",
+      "stars": 14472,
+      "language": "Rust",
+      "topic": "Ứng dụng & Tiện ích",
+      "preview": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+      "origin": "TopRepo",
+      "description_vi": "Sổ ghi chép AI local-first cho họp riêng tư, không bot, SQLite tại chỗ, BYOK, thay thế Granola.",
+      "category": "office",
+      "categories": [
+        "office"
+      ],
+      "tags": [
+        "meeting notes",
+        "local-first",
+        "AI notetaker"
+      ]
+    },
+    {
       "name": "vercel/satori",
       "url": "https://github.com/vercel/satori",
       "description": "Enlightened library to convert HTML and CSS to SVG",
@@ -19683,6 +19725,27 @@
         "chạy APK Windows",
         "Android trên PC",
         "QEMU"
+      ]
+    },
+    {
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "stars_text": "13.2K",
+      "stars": 13249,
+      "language": "Python",
+      "topic": "Bảo mật",
+      "preview": "https://opengraph.githubassets.com/1/NVIDIA/garak",
+      "origin": "TopRepo",
+      "description_vi": "Công cụ quét lỗ hổng LLM của NVIDIA để kiểm tra an toàn mô hình ngôn ngữ.",
+      "category": "sec",
+      "categories": [
+        "sec"
+      ],
+      "tags": [
+        "LLM security",
+        "vulnerability scanner",
+        "AI safety"
       ]
     },
     {
@@ -20069,6 +20132,27 @@
       "tags": []
     },
     {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars_text": "11.6K",
+      "stars": 11608,
+      "language": "Python",
+      "topic": "API & Dữ liệu",
+      "preview": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+      "origin": "TopRepo",
+      "description_vi": "Dịch ngược bất kỳ website nào thành API client có kiểu, dùng với Claude Code, Codex, Cursor, OpenCode.",
+      "category": "scrape",
+      "categories": [
+        "scrape"
+      ],
+      "tags": [
+        "reverse engineering",
+        "API client",
+        "coding agent"
+      ]
+    },
+    {
       "name": "Agents365-ai/drawio-skill",
       "url": "https://github.com/Agents365-ai/drawio-skill",
       "description": "Vẽ sơ đồ draw.io từ mô tả tiếng nói tự nhiên hoặc từ code, Terraform, SQL, xuất PNG, SVG, PDF dễ sửa",
@@ -20087,6 +20171,27 @@
         "tạo ERD từ SQL"
       ],
       "preview": "https://opengraph.githubassets.com/00c93b5d2cb98799288638450bc81de7fc7efca86b40058e5784584ffe3bd888/Agents365-ai/drawio-skill"
+    },
+    {
+      "name": "frappe/frappe",
+      "url": "https://github.com/frappe/frappe",
+      "description": "Low code web framework for real world applications, in Python and Javascript",
+      "stars_text": "11.3K",
+      "stars": 11303,
+      "language": "Python",
+      "topic": "Web & Giao diện",
+      "preview": "https://opengraph.githubassets.com/1/frappe/frappe",
+      "origin": "TopRepo",
+      "description_vi": "Framework web low-code Python/JavaScript cho ứng dụng thực tế, nền của ERPNext.",
+      "category": "backend",
+      "categories": [
+        "backend"
+      ],
+      "tags": [
+        "low-code",
+        "ERP",
+        "web framework"
+      ]
     },
     {
       "name": "mautic/mautic",
@@ -20167,6 +20272,27 @@
         "quản lý rủi ro đầu tư"
       ],
       "preview": "https://opengraph.githubassets.com/9bf06385d7aa75e60880f012c449c5f730bfedf1fa9b132b089e200514c12f1c/tradermonty/claude-trading-skills"
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes.",
+      "stars_text": "10.8K",
+      "stars": 10813,
+      "language": "TypeScript",
+      "topic": "Công cụ lập trình",
+      "preview": "https://opengraph.githubassets.com/1/anthropics/claude-code-action",
+      "origin": "TopRepo",
+      "description_vi": "GitHub Action chính thức chạy Claude Code trên PR và issue: trả lời, review và sửa code.",
+      "category": "coding",
+      "categories": [
+        "coding"
+      ],
+      "tags": [
+        "Claude Code",
+        "GitHub Actions",
+        "code review"
+      ]
     },
     {
       "name": "invoiceninja/invoiceninja",
@@ -20667,6 +20793,27 @@
         "danh sách API",
         "public API",
         "API miễn phí"
+      ]
+    },
+    {
+      "name": "vllm-project/vllm-omni",
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "stars_text": "8.6K",
+      "stars": 8587,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/vllm-project/vllm-omni",
+      "origin": "TopRepo",
+      "description_vi": "Framework suy luận hiệu quả cho mô hình omni-modality (text, ảnh, audio, video).",
+      "category": "platform",
+      "categories": [
+        "platform"
+      ],
+      "tags": [
+        "inference",
+        "multimodal",
+        "model serving"
       ]
     },
     {
@@ -21566,6 +21713,27 @@
       ]
     },
     {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars_text": "5.8K",
+      "stars": 5789,
+      "language": "TypeScript",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/future-agi/omega",
+      "origin": "TopRepo",
+      "description_vi": "Framework mã nguồn mở cho agent tự trị chạy dài, tự cải thiện và đội agent.",
+      "category": "agent",
+      "categories": [
+        "agent"
+      ],
+      "tags": [
+        "AI agent",
+        "multi-agent",
+        "agent framework"
+      ]
+    },
+    {
       "name": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
       "description": "Gom email, chat trên web và WhatsApp về một hộp thư chăm sóc khách hàng, tự cài trên máy chủ riêng",
@@ -21862,6 +22030,27 @@
         "chat AI",
         "no-code",
         "tự host"
+      ]
+    },
+    {
+      "name": "mw00/project-maya",
+      "url": "https://github.com/mw00/project-maya",
+      "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
+      "stars_text": "4.5K",
+      "stars": 4502,
+      "language": "C++",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/mw00/project-maya",
+      "origin": "TopRepo",
+      "description_vi": "Chạy mô hình MoE mở 26B–748B tại chỗ qua VRAM/RAM/NVMe từ 8 GB VRAM, API tương thích OpenAI/Anthropic.",
+      "category": "platform",
+      "categories": [
+        "platform"
+      ],
+      "tags": [
+        "local LLM",
+        "MoE",
+        "inference"
       ]
     },
     {
@@ -22407,6 +22596,27 @@
         "tùy biến mặt đồng hồ"
       ],
       "preview": "https://opengraph.githubassets.com/c25786a1e0ef2613f02f237437fe05a836d8f2346ba2c7f9a595f9ba60eb9884/pookjw/HermesEnabler"
+    },
+    {
+      "name": "tigerless-labs/agent-memory",
+      "url": "https://github.com/tigerless-labs/agent-memory",
+      "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
+      "stars_text": "3.0K",
+      "stars": 2997,
+      "language": "Python",
+      "topic": "AI & LLM",
+      "preview": "https://opengraph.githubassets.com/1/tigerless-labs/agent-memory",
+      "origin": "TopRepo",
+      "description_vi": "Runtime bộ nhớ dài hạn cho AI agent, Markdown là nguồn sự thật, truy hồi tại chỗ, Claude Code và Codex dùng chung.",
+      "category": "memory",
+      "categories": [
+        "memory"
+      ],
+      "tags": [
+        "agent memory",
+        "KMS",
+        "local-first"
+      ]
     },
     {
       "name": "Vincentwei1021/video-talkcraft",
