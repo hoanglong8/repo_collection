@@ -1,8 +1,8 @@
 {
   "source": "https://phandonggiang.com/kho-repo",
   "source_name": "Kho Repo – Phan Đông Giang + Kho Repo – Tuấn IT (tuanitz.com/kho-repo)",
-  "crawled_at": "2026-12-21",
-  "total": 1266,
+  "crawled_at": "2026-12-26",
+  "total": 1270,
   "repos": [
     {
       "name": "codecrafters-io/build-your-own-x",
@@ -21594,6 +21594,24 @@
       "preview": "https://opengraph.githubassets.com/2a71e2b3b30addd4e12296c4c829980d7d181254543bc23383400797469d0b2d/wassupjay/n8n-free-templates"
     },
     {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "stars_text": "6.3K",
+      "stars": 6270,
+      "language": "HTML",
+      "topic": "genvideo",
+      "preview": "https://opengraph.githubassets.com/1/doorlessai/explainer-video",
+      "description_vi": "Skill cho AI coding agent dựng video giải thích bằng code (Three.js, WebGL, Canvas) theo phong cách của các kênh YouTube nổi tiếng, xuất MP4 1080p ngay trên máy.",
+      "category": "genvideo",
+      "categories": [
+        "genvideo"
+      ],
+      "tags": [
+        "Dựng video & Slide tự động"
+      ]
+    },
+    {
       "name": "rasbt/reasoning-from-scratch",
       "url": "https://github.com/rasbt/reasoning-from-scratch",
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
@@ -23100,6 +23118,24 @@
       "preview": "https://opengraph.githubassets.com/5d0b964b12f7aa876015db801946e702ef94123afffc87b99e599c34b8014e10/zubair-trabzada/ai-sales-team-claude"
     },
     {
+      "name": "museaigen/awesome-muse-prompts",
+      "url": "https://github.com/museaigen/awesome-muse-prompts",
+      "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "stars_text": "1.7K",
+      "stars": 1651,
+      "language": "Khác",
+      "topic": "skills",
+      "preview": "https://opengraph.githubassets.com/1/museaigen/awesome-muse-prompts",
+      "description_vi": "Bộ sưu tập mã nguồn mở các prompt cho Muse Video và Muse Image (công cụ tạo video, ảnh bằng AI), kèm ảnh xem trước, nguồn gốc và dữ liệu JSON.",
+      "category": "skills",
+      "categories": [
+        "skills"
+      ],
+      "tags": [
+        "Skill, Prompt & Mẫu cho AI"
+      ]
+    },
+    {
       "name": "prebid/Prebid.js",
       "url": "https://github.com/prebid/Prebid.js",
       "description": "Setup and manage header bidding advertising partners without writing code or confusing line items. Prebid.js is open source and free.",
@@ -23406,6 +23442,24 @@
       ]
     },
     {
+      "name": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "stars_text": "1.0K",
+      "stars": 1029,
+      "language": "JavaScript",
+      "topic": "awesome",
+      "preview": "https://opengraph.githubassets.com/1/flowith-ai/awesome-gpt-6.3-astra",
+      "description_vi": "Kho tổng hợp hơn 2.800 sản phẩm người dùng đã làm bằng GPT-6.3 Astra và đăng trên X, có ảnh bìa, video và cách làm, kèm skill để AI agent tìm trong kho.",
+      "category": "awesome",
+      "categories": [
+        "awesome"
+      ],
+      "tags": [
+        "Danh sách Awesome & Tổng hợp"
+      ]
+    },
+    {
       "name": "op7418/guizang-product-video-skill",
       "url": "https://github.com/op7418/guizang-product-video-skill",
       "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。",
@@ -23445,6 +23499,24 @@
         "motion design code",
         "Playwright video",
         "ffmpeg"
+      ]
+    },
+    {
+      "name": "bearcraft-studios/capcraft-android",
+      "url": "https://github.com/bearcraft-studios/capcraft-android",
+      "description": "An open-source mobile video editor in Rust while using Kotlin as the UI framework.",
+      "stars_text": "1.0K",
+      "stars": 951,
+      "language": "Rust",
+      "topic": "genvideo",
+      "preview": "https://opengraph.githubassets.com/1/bearcraft-studios/capcraft-android",
+      "description_vi": "Trình dựng video mã nguồn mở cho Android, viết lại theo kiểu CapCut bằng Rust và Kotlin, chạy ngay trên điện thoại, không cần tài khoản hay đám mây.",
+      "category": "genvideo",
+      "categories": [
+        "genvideo"
+      ],
+      "tags": [
+        "Dựng video & Slide tự động"
       ]
     },
     {
@@ -25524,8 +25596,8 @@
     {
       "name": "Kho Repo – Phan Đông Giang",
       "url": "https://phandonggiang.com/kho-repo",
-      "crawled_at": "2026-12-14",
-      "total": 1075
+      "crawled_at": "2026-12-26",
+      "total": 1061
     },
     {
       "name": "Kho Repo – Tuấn IT",
